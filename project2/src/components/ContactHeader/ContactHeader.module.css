@@ -1,0 +1,14 @@
+.contactSection {
+	margin: 0 auto;
+	max-width: 1000px;
+}
+.contactSection h1 {
+	font-size: 48px;
+	font-weight: 700;
+	max-width: 88%;
+}
+
+.contactSection p {
+	font-weight: 500;
+	text-align: justify;
+}

@@ -1,0 +1,60 @@
+.container {
+	display: flex;
+	max-width: 1000px;
+	margin: 0 auto;
+	margin-top: 40px;
+	align-items: end;
+	/* color: cadetblue; */
+}
+
+.topView {
+	display: flex;
+	gap: 20px;
+}
+
+.contactForm {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.contactForm form {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+}
+
+.formControl {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	position: relative;
+}
+
+.formControl label {
+	font-size: 14px;
+	position: absolute;
+	top: -12px;
+	left: 12px;
+	background-color: white;
+	padding: 0 10px;
+}
+
+.formControl input {
+	/* border-radius: 12px; */
+	height: 40px;
+	font-size: 16px;
+	padding: 0 8px;
+}
+
+.formControl textarea {
+	resize: none;
+	/* min-height: 40px; */
+	font-size: 17px;
+	padding: 16px 5px;
+	font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.contactImage img {
+	height: 600px;
+}

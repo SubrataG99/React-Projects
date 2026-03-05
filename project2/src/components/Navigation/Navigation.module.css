@@ -1,0 +1,15 @@
+.navigation {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 8px;
+	height: 72px;
+	background-color: aliceblue;
+}
+
+.navigation ul {
+	display: flex;
+	list-style-type: none;
+	gap: 32px;
+	font-weight: 500;
+}
